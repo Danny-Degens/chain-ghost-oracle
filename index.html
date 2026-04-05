@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chain Ghost Oracle</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="badge">simulated oracle feed</div>
+        <h1>Chain Ghost Oracle</h1>
+        <p class="lede">
+          Watch the next pulse, read the tape, and place your bet on wick, chop, or trend.
+        </p>
+        <div class="stats">
+          <div><span>Feed</span><strong id="feedPrice">$2,438.12</strong></div>
+          <div><span>Pulse</span><strong id="pulseState">awaiting</strong></div>
+          <div><span>Entropy</span><strong id="entropy">62%</strong></div>
+        </div>
+      </section>
+
+      <section class="arena">
+        <div class="oracle-card">
+          <div class="card-head">
+            <h2>Oracle Console</h2>
+            <button id="pulseBtn" type="button">Pulse feed</button>
+          </div>
+          <div class="ticker">
+            <div class="ticker-label">next price pulse</div>
+            <div class="ticker-value" id="tickerValue">$2,441.87</div>
+          </div>
+          <div class="choices" role="group" aria-label="Bet on the next price pulse">
+            <button class="choice active" data-choice="wick" type="button">Wick</button>
+            <button class="choice" data-choice="chop" type="button">Chop</button>
+            <button class="choice" data-choice="trend" type="button">Trend</button>
+          </div>
+          <p class="result" id="resultText">Choose a path, then wait for the ghost to reveal the next move.</p>
+        </div>
+
+        <aside class="sidebar">
+          <div class="panel">
+            <h3>Feed Behavior</h3>
+            <ul>
+              <li>Wick: sharp probe, fast rejection.</li>
+              <li>Chop: noisy range, no conviction.</li>
+              <li>Trend: clean follow-through, sustained drift.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Oracle Notes</h3>
+            <p>
+              This is a static simulation with no chain access. Each pulse reshuffles the tape and animates a new market state.
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </body>
+</html>
